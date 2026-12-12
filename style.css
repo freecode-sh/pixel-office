@@ -1,0 +1,200 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  --ink: #282242;
+  color: var(--ink);
+  background:
+    radial-gradient(#b5acde 1px, transparent 1.2px) 0 0/10px 10px,
+    #dcd6fa;
+  font:
+    bold 15px 'Courier New',
+    monospace;
+}
+main {
+  width: min(920px, 94%, 113vh);
+  margin: 4vh auto;
+}
+header,
+footer,
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+header {
+  margin-bottom: 18px;
+}
+h1 {
+  margin: 0;
+  letter-spacing: -0.08em;
+  font-size: clamp(27px, 5vw, 48px);
+  text-shadow: 2px 2px #fff;
+}
+button,
+input,
+dialog {
+  color: inherit;
+  font: inherit;
+  border: 2px solid;
+  border-radius: 6px;
+  background: #fffbeb;
+  padding: 10px 14px;
+  min-width: 0;
+}
+button,
+section,
+dialog {
+  box-shadow: 3px 4px var(--ink);
+  cursor: pointer;
+}
+button:hover,
+button[aria-pressed='true'] {
+  background: #ffe180;
+}
+button:active {
+  transform: translate(2px, 2px);
+  box-shadow: none;
+}
+section {
+  cursor: default;
+  border: 3px solid;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff9ed;
+}
+footer,
+.bar {
+  padding: 10px 14px;
+}
+.bar {
+  background: #302a50;
+  color: #fff;
+}
+#mode {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+#mode:before {
+  content: '';
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  background: #74e9b6;
+  margin-right: 8px;
+}
+#room {
+  position: relative;
+  border-bottom: 3px solid;
+}
+canvas {
+  display: block;
+  width: 100%;
+  image-rendering: pixelated;
+}
+#room button {
+  position: absolute;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  width: 21%;
+  height: 26%;
+}
+#room button:hover,
+#room button[aria-pressed='true'] {
+  outline: 3px dashed white;
+}
+#team {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin: 20px 0 36px;
+}
+#team button {
+  text-align: left;
+  overflow-wrap: anywhere;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+#team b:before {
+  content: '';
+  background: var(--accent);
+  border: 1.5px solid;
+  display: inline-block;
+  height: 11px;
+  width: 11px;
+  margin-right: 8px;
+}
+small {
+  font:
+    14px Arial,
+    sans-serif;
+}
+meter {
+  margin-top: auto;
+  width: 100%;
+  height: 9px;
+  appearance: none;
+  background: linear-gradient(to right, var(--accent) var(--fill), #e9e3d9 var(--fill));
+  border: 1px solid;
+}
+meter::-webkit-meter-bar {
+  background: none;
+  border: 0;
+}
+meter::-webkit-meter-optimum-value {
+  background: none;
+}
+meter::-moz-meter-bar {
+  background: none;
+}
+dialog {
+  width: min(400px, 95%);
+  padding: 24px;
+  cursor: auto;
+}
+dialog::backdrop {
+  background: #20143388;
+}
+label,
+input {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+}
+form footer {
+  padding: 12px 0;
+}
+#move {
+  white-space: nowrap;
+}
+@media (max-width: 650px) {
+  main {
+    width: 94%;
+    margin: 24px auto;
+  }
+  #team {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  footer,
+  .bar,
+  button {
+    font-size: 12px;
+    padding: 10px;
+  }
+  #team button {
+    font-size: 15px;
+  }
+  button {
+    min-height: 44px;
+  }
+  #room button {
+    min-height: 0;
+  }
+}

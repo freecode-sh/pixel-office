@@ -1,0 +1,30 @@
+{
+  "template": {
+    "slug": "pixel-office",
+    "title": "Pixel Office",
+    "description": "Arrange a tiny pixel studio, assign tasks to four teammates and watch simulated progress at their desks.",
+    "tags": [
+      "Productivity",
+      "Pixel art",
+      "Simulation"
+    ],
+    "cover": {
+      "path": "docs/art/cover.webp",
+      "caption": "Pixel Office cover"
+    },
+    "screenshots": [
+      {
+        "path": "docs/art/desktop.webp",
+        "caption": "Pixel Office on desktop"
+      },
+      {
+        "path": "docs/art/mobile.webp",
+        "caption": "Pixel Office on mobile"
+      }
+    ],
+    "kind": "Pixel art team simulator"
+  },
+  "workspace": {
+    "runtime": "worker"
+  }
+}

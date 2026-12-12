@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pixel Office</title>
+  <link rel="stylesheet" href="style.css" />
+  <main>
+    <header>
+      <h1>Pixel Office</h1>
+      <button id="play">Ⅱ Pause demo</button>
+    </header>
+    <section>
+      <div class="bar"><b>✦ &nbsp;Studio 01</b><span id="mode">Live demo</span></div>
+      <div id="room">
+        <canvas width="320" height="192" aria-label="Pixel studio with four agents"></canvas>
+      </div>
+      <footer>
+        <span id="hint" role="status">Choose a teammate to edit their task.</span
+        ><button id="move">⇄ Rearrange</button>
+      </footer>
+    </section>
+    <div id="team"></div>
+    <dialog>
+      <form>
+        <h2>Edit assignment</h2>
+        <label>Name<input id="who" maxlength="16" required /></label>
+        <label>Task<input id="task" maxlength="48" required /></label>
+        <label>Progress<input id="progress" type="range" min="0" max="100" /></label>
+        <footer>
+          <button type="button" id="cancel">Cancel</button><button>Save changes</button>
+        </footer>
+      </form>
+    </dialog>
+  </main>
+  <script src="room.js"></script>
+  <script src="app.js"></script>
+</html>
