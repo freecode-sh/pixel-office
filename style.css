@@ -13,8 +13,8 @@ body {
     monospace;
 }
 main {
-  width: min(920px, 94%, 113vh);
-  margin: 4vh auto;
+  width: min(920px, 94%, clamp(560px, 94vh, 920px));
+  margin: 2vh auto;
 }
 header,
 footer,
@@ -196,5 +196,74 @@ form footer {
   }
   #room button {
     min-height: 0;
+  }
+}
+[hidden] {
+  display: none !important;
+}
+.bar button {
+  color: var(--ink);
+  padding: 6px 10px;
+  white-space: nowrap;
+  box-shadow: none;
+}
+#seek {
+  flex: 1;
+  min-width: 0;
+  accent-color: #ffdc79;
+  margin: 0;
+  cursor: pointer;
+}
+#position {
+  white-space: nowrap;
+}
+.note {
+  text-align: center;
+  font:
+    14px/1.5 Arial,
+    sans-serif;
+}
+#team {
+  margin-bottom: 14px;
+}
+#team button {
+  min-height: 104px;
+}
+#tasks {
+  display: block;
+  font:
+    15px/1.5 Arial,
+    sans-serif;
+  width: 100%;
+  padding: 10px;
+  border: 2px solid;
+  border-radius: 6px;
+  margin: 8px 0;
+  color: inherit;
+}
+#log {
+  font:
+    14px/1.6 Arial,
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+[aria-current='step'] {
+  background: #ffe180;
+  font-weight: bold;
+}
+@media (max-width: 650px) {
+  .bar {
+    gap: 7px;
+    padding: 4px 8px;
+  }
+  #mode {
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+  #mode:before {
+    margin-right: 4px;
+  }
+  .bar button {
+    padding: 4px 6px;
   }
 }

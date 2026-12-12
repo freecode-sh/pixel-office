@@ -7,10 +7,17 @@
   <main>
     <header>
       <h1>Pixel Office</h1>
-      <button id="play">Ⅱ Pause demo</button>
+      <button id="load">Import JSONL</button
+      ><input id="files" type="file" accept=".jsonl,.ndjson" multiple hidden />
     </header>
     <section>
-      <div class="bar"><b>✦ &nbsp;Studio 01</b><span id="mode">Live demo</span></div>
+      <div class="bar">
+        <span id="mode">Sample team</span
+        ><input aria-label="Replay position" type="range" id="seek" min="0" /><span
+          id="position"
+        ></span
+        ><button id="play">Ⅱ Pause</button>
+      </div>
       <div id="room">
         <canvas width="320" height="192" aria-label="Pixel studio with four agents"></canvas>
       </div>
@@ -20,12 +27,20 @@
       </footer>
     </section>
     <div id="team"></div>
-    <dialog>
+    <p class="note">
+      Replay up to four Claude Code JSONL sessions locally. Files stay in this tab.
+    </p>
+    <dialog id="editor">
       <form>
-        <h2>Edit assignment</h2>
+        <h2>Teammate</h2>
         <label>Name<input id="who" maxlength="16" required /></label>
-        <label>Task<input id="task" maxlength="48" required /></label>
-        <label>Progress<input id="progress" type="range" min="0" max="100" /></label>
+        <label id="sample"
+          >Sample tasks, one per line<textarea id="tasks" rows="5" maxlength="400"></textarea>
+        </label>
+        <div id="history">
+          <small id="summary"></small>
+          <ol id="log"></ol>
+        </div>
         <footer>
           <button type="button" id="cancel">Cancel</button><button>Save changes</button>
         </footer>
@@ -33,5 +48,6 @@
     </dialog>
   </main>
   <script src="room.js"></script>
+  <script src="pixel-agents.js"></script>
   <script src="app.js"></script>
 </html>

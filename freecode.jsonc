@@ -2,27 +2,67 @@
   "template": {
     "slug": "pixel-office",
     "title": "Pixel Office",
-    "description": "Arrange a tiny pixel studio, assign tasks to four teammates and watch simulated progress at their desks.",
-    "tags": [
-      "Productivity",
-      "Pixel art",
-      "Simulation"
+    "kind": "Claude Code session replay dashboard",
+    "description": "Replay up to four Claude Code sessions side by side in a pixel art office. See which files your agents touched, inspect failed tool calls and rearrange desks.",
+    "overview": {
+      "about": "Pixel Office turns Claude Code JSONL logs into a tiny animated team. Each desk represents a session. Scrub through tool calls, click a teammate to see nearby results, and move people between desks. The starter adapts MIT-licensed Pixel Agents code for a standalone HTML, CSS and JavaScript project with original canvas art.",
+      "useCases": [
+        "Show how a coding agent built your class project without putting a full transcript on screen.",
+        "Find failed tool calls across several sessions.",
+        "Design a custom pixel art workspace with your own characters and task sequences."
+      ],
+      "includes": [
+        "Four editable sample teammates and a practice JSONL file",
+        "Local file import with a shared playhead, pause and replay controls",
+        "Tool history showing completion, errors and missing results",
+        "A canvas room drawn from editable sprite grids"
+      ]
+    },
+    "faq": [
+      {
+        "question": "How can I try Pixel Office without Claude Code?",
+        "answer": "Open the sample office, then select Import JSONL and choose the included example.jsonl. Click the first teammate to inspect the sample session."
+      },
+      {
+        "question": "Does Pixel Office monitor running agents?",
+        "answer": "It replays saved sessions. Tool calls advance every two seconds in file order. The meters show position within each log, so they do not predict when a task will finish."
+      },
+      {
+        "question": "Where are my Claude Code logs stored?",
+        "answer": "The starter reads your selected files in browser memory. Close logs or reload to discard the replay. File basenames and tool names can be visible, so review the screen before sharing."
+      },
+      {
+        "question": "Is this the Pixel Agents VS Code extension?",
+        "answer": "This standalone adaptation uses the extension’s tool status, transcript and blinking logic. It runs without VS Code and uses original room art. It does not start agents, watch folders or issue commands."
+      }
     ],
     "cover": {
       "path": "docs/art/cover.webp",
-      "caption": "Pixel Office cover"
+      "caption": "Pixel Office with four animated teammates"
     },
     "screenshots": [
       {
         "path": "docs/art/desktop.webp",
-        "caption": "Pixel Office on desktop"
+        "caption": "Sample tasks and the session replay controls",
+        "dimensions": {
+          "width": 1280,
+          "height": 850
+        }
       },
       {
         "path": "docs/art/mobile.webp",
-        "caption": "Pixel Office on mobile"
+        "caption": "The pixel studio and teammate cards on a phone",
+        "dimensions": {
+          "width": 390,
+          "height": 844
+        }
       }
     ],
-    "kind": "Pixel art team simulator"
+    "tags": [
+      "Developer tools",
+      "AI agents",
+      "Apps"
+    ]
   },
   "workspace": {
     "runtime": "worker"
